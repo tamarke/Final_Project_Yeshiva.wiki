@@ -14,4 +14,17 @@ We don't have so much differences between all of us, but...
 * Tamar and Adina work.
 
 ###Our client:
+ Friends committee of Yeshivat "Hayey Moshe".
 
+###Other interested parties:
+* Organizations, institutions and associations.
+* Contributors.
+
+###Code of conduct group members:
+Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
+
+###Communication ways between group members:
+* Mobile phone.
+* E-mail.
+* Gitter.
+* Meeting.
