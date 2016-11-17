@@ -35,3 +35,7 @@ GDP is planned to be distributed by the cloud HEROKU, and the code is planned to
 * The variables will start with the small. When naming a variable that contains more than one word each word after the first begins with a capital letter.
 * Significant names, ie. where the variable as evidenced by its role in the code, and the value he remembers.
 * A member who does any change, has to write a short document summarizing what was changed in the code.
+
+###Use case diagram:
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/UmlDiagram.jpg)
