@@ -1,2 +1,1 @@
-[Link to](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf)
-[live application](https://demo.reactstarterkit.com/)
+[Link to SRS] https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnSRS.pdf
