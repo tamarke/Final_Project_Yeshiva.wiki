@@ -10,4 +10,8 @@ This document serves us as a documentation and a guideline of implementation of 
 * Risks Management.
 * User Manual.
 
+| Capability | Capability Description | Risk Level if not implemented |
+|---|---|---|
+| Add a member | A member adds himself by inserting his personal details | Critical |
+
 ##2. 
