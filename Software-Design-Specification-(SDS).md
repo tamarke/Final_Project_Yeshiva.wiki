@@ -12,6 +12,11 @@ This document serves us as a documentation and a guideline of implementation of 
 
 | Capability | Capability Description | Risk Level if not implemented |
 |---|---|---|
-| Add a member | A member adds himself by inserting his personal details | Critical |
-
+| Add a member-by the member | A member adds himself by inserting his personal details | Critical |
+| Remove a member | A member remove himself by clicking on a boutton of "delete me from list members" | Medium |
+| Add a member -by the Management|Management adds a member by inserting the member personal details | Critical |
+| Remove a member |Management remove a member by clicking on a boutton of "delete member from list members" | Medium |
+| Add member to donate list |Management adds a member to donate list by inserting the member bank details or other way to pay| Critical |
+| Alert |The Management gets an alert when the "Direct Debit" of any donate ends| Critical |
+| Send an Email | A member gets a message when there is an event in the "Yeshiva" | Medium |
 ##2. 
