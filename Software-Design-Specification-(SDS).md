@@ -20,3 +20,7 @@ This document serves us as a documentation and a guideline of implementation of 
 | Alert |The Management gets an alert when the "Direct Debit" of any donate ends| Critical |
 | Send an Email | A member gets a message when there is an event in the "Yeshiva" | Medium |
 ##2. 
+##3.
+##4.
+##5.
+##6.
