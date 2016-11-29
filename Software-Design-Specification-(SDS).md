@@ -21,6 +21,7 @@ This document serves us as a documentation and a guideline of implementation of 
 | Send an Email | A member gets a message when there is an event in the "Yeshiva" | Medium |
 
 ##2. Deployment Diagrams
+
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
 ##5. Persistence
