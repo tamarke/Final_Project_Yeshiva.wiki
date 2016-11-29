@@ -28,6 +28,9 @@ the YedidOn is written as a web application, so The user interface is displayed 
 ![project logo (this one for is taken from basecamp - a project management service)]
 (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/MemberCard.jpg)
 
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/secretaryCard.jpg)
+
 ### Sequence Diagram
 Describes the Login and register process
 ![project logo (this one for is taken from basecamp - a project management service)]
