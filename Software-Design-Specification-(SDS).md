@@ -65,3 +65,26 @@ Project tasks will be run on board of the GitHub.
 | Lack of Data Security | 3 | 2 | We'll use data security algorithms |We'll check an option to have an advanced protection |
 
 ##6. User Manual
+###How To Use
+
+<b>How to use as a volunteer<b/>
+
+Fill in the details in the joining application.
+
+Enter the personal profile and check what need to be done.
+
+Check messages from team manger.
+
+How to use as a Human resource
+
+Enter the system database and create\update\delete a new volunteer profile
+
+Check witch one of the volunteer is more active in the organization.
+
+How to use as a Team manager
+
+Create a new event.
+
+Add/reduce a team member to his team/
+
+Check what are the personal tasks for each one of his team members.
