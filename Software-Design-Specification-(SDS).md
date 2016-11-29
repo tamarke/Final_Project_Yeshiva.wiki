@@ -25,9 +25,11 @@ This document serves us as a documentation and a guideline of implementation of 
 ![project logo (this one for is taken from basecamp - a project management service)](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
 ### CRC Cards & Class Diagrams
 ### Sequence Diagram
+Describes the Login and register process
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/RP.jpg)
 
 ##3. Persistence
-
 ![project logo (this one for is taken from basecamp - a project management service)]
 (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/Persistence.jpg)
 
