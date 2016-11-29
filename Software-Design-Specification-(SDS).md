@@ -21,7 +21,9 @@ This document serves us as a documentation and a guideline of implementation of 
 | Send an Email | A member gets a message when there is an event in the "Yeshiva" | Medium |
 
 ##2. Deployment Diagrams
-[Link to Deployment Diagrams] https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOn-logo.jpg)
+
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
 ##5. Non-functional Requirements
