@@ -28,6 +28,8 @@ This document serves us as a documentation and a guideline of implementation of 
 | Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
 |---|---|---|---|---|
 |Lack of familiarity and experience of the development team in building interfaces that databases.| 2 | 2 | The project will be done on a language and environment that we know | We'll hire someone who knows the material to learn about what we don"t know |
-|Lack of familiarity and experience of the development team in building interfaces that databases.| 2 | 2 | The project will be done on a language and environment that we know | We'll hire someone who knows the material to learn about what we don"t know |
+|The project will not end until the end of the course.| 3 | 2 | Optimum setting of modular units before project commencement and rated| We'll give him the project as it is|
+| Lack of Data Security | 3 | 2 |||
+
 
 ##6. Non-functional Requirements
