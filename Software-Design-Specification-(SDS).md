@@ -25,6 +25,9 @@ This document serves us as a documentation and a guideline of implementation of 
 ![project deployment diagram (this one for is taken from basecamp - a project management service)](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
 the YedidOn is written as a web application, so The user interface is displayed by a browser, Google Chrome particular match-supports most JavaScript functionality etc'. The browser sends HTTP requests and receive responses from the server is stored Bhiroko and written in NODEJS taught in the course. The server performs calculations are required, pulls data from DB and write to it.
 ### CRC Cards & Class Diagrams
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/MemberCard.jpg)
+
 ### Sequence Diagram
 Describes the Login and register process
 ![project logo (this one for is taken from basecamp - a project management service)]
