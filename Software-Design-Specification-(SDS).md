@@ -67,16 +67,16 @@ Project tasks will be run on board of the GitHub.
 ##6. User Manual
 ###How To Use
 
-**How to use as a volunteer**
+**How to use as a volunteer**<br/>
 Fill in the details in the joining application.
 Enter the personal profile and check what need to be done.
 Check messages from team manger.
 
-**How to use as a Human resource**
+**How to use as a Human resource**<br/>
 Enter the system database and create\update\delete a new volunteer profile
 Check witch one of the volunteer is more active in the organization.
 
-**How to use as a Team manager**
+**How to use as a Team manager**<br/>
 Create a new event.
 Add/reduce a team member to his team/
 Check what are the personal tasks for each one of his team members.
