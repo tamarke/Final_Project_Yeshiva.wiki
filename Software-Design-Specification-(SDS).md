@@ -27,6 +27,9 @@ This document serves us as a documentation and a guideline of implementation of 
 ### Sequence Diagram
 
 ##3. Persistence
+
+![project logo (this one for is taken from basecamp - a project management service)]
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOn-logo.jpg)
 https://github.com/tamarke/Final_Project_Yeshiva/blob/master/Persistence.jpg
 
 ##4. Non-functional Requirements
