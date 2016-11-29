@@ -35,15 +35,15 @@ Exercised in C#
 * Retrieving information from the database
 * Insert / update database information
 * Filter demand information
-client:
-Exercised in HTML, CSS, JavaScript, angular, JOuery
-Management information display I / O front of the user
-Communication with the server
-Project management:
-The project will be conducted in GitHub
-Project management tasks:
-Project tasks will be run on bord of the GitHub
 
+###Client:
+Exercised in HTML, CSS, JavaScript, angular, JOuery.<br/>
+Management information display I/O front of the user.<br/>
+Communication with the server.
+###Project management:
+The project will be conducted in GitHub.
+###Project management tasks:
+Project tasks will be run on board of the GitHub.
 
 ##5. Risk Management
 | Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
