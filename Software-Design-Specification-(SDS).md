@@ -25,7 +25,10 @@ This document serves us as a documentation and a guideline of implementation of 
 [link](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.jpg)
 ### CRC Cards & Class Diagrams
 ### Sequence Diagram
+
 ##3. Persistence
+https://github.com/tamarke/Final_Project_Yeshiva/blob/master/Persistence.jpg
+
 ##4. Non-functional Requirements
 ###Database:
 Using SQL database
