@@ -21,7 +21,7 @@ This document serves us as a documentation and a guideline of implementation of 
 | Send an Email | A member gets a message when there is an event in the "Yeshiva" | Medium |
 
 ##2. Deployment Diagrams
-     (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
+[Link to Deployment Diagrams] https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
 ##5. Non-functional Requirements
