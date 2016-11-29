@@ -27,6 +27,23 @@ This document serves us as a documentation and a guideline of implementation of 
 ### Sequence Diagram
 ##3. Persistence
 ##4. Non-functional Requirements
+###Database:
+Using SQL database
+###Server:
+Exercised in C#
+###Provide access to information in the database based on user request:
+* Retrieving information from the database
+* Insert / update database information
+* Filter demand information
+client:
+Exercised in HTML, CSS, JavaScript, angular, JOuery
+Management information display I / O front of the user
+Communication with the server
+Project management:
+The project will be conducted in GitHub
+Project management tasks:
+Project tasks will be run on bord of the GitHub
+
 
 ##5. Risk Management
 | Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
