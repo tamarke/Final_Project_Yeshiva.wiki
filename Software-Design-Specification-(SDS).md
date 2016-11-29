@@ -25,4 +25,7 @@ This document serves us as a documentation and a guideline of implementation of 
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
 ##5. Persistence
+| Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
+|---|---|---|
+
 ##6. Non-functional Requirements
