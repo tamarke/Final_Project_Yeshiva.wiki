@@ -22,7 +22,7 @@ This document serves us as a documentation and a guideline of implementation of 
 
 ##2. UML Diagrams
 ### Deployment Diagrams
-![project logo (this one for is taken from basecamp - a project management service)](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
+![project deployment diagram (this one for is taken from basecamp - a project management service)](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
 ### CRC Cards & Class Diagrams
 ### Sequence Diagram
 Describes the Login and register process
