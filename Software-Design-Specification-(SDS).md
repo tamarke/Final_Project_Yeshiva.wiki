@@ -27,5 +27,7 @@ This document serves us as a documentation and a guideline of implementation of 
 ##5. Persistence
 | Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
 |---|---|---|---|---|
+|Lack of familiarity and experience of the development team in building interfaces that databases.| 2 | 2 | The project will be done on a language and environment that we know | We'll hire someone who knows the material to learn about what we don"t know |
+|Lack of familiarity and experience of the development team in building interfaces that databases.| 2 | 2 | The project will be done on a language and environment that we know | We'll hire someone who knows the material to learn about what we don"t know |
 
 ##6. Non-functional Requirements
