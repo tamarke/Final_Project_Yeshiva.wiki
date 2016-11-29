@@ -24,7 +24,8 @@ This document serves us as a documentation and a guideline of implementation of 
      (https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.png)
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
-##5. Persistence
+##5. Non-functional Requirements
+##6. Persistence
 | Risk | Severity (1-3) | Probability (1-3)| Steps taken lowering risk | Alternative option |
 |---|---|---|---|---|
 |Lack of familiarity and experience of the development team in building interfaces that databases.| 2 | 2 | The project will be done on a language and environment that we know | We'll hire someone who knows the material to learn about what we don"t know |
@@ -32,4 +33,4 @@ This document serves us as a documentation and a guideline of implementation of 
 | Lack of Data Security | 3 | 2 |||
 
 
-##6. Non-functional Requirements
+
