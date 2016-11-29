@@ -73,6 +73,6 @@ Fill in your personal details.
 Click on "Done" to complete the process.
 
 **How to use as a management**<br/>
-Create a new event.
-Add/reduce a team member to his team/
-Check what are the personal tasks for each one of his team members.
+click on "join" button to join a membership.
+Fill in the member personal details.
+Click on "Done" to complete the process.
