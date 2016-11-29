@@ -22,7 +22,7 @@ This document serves us as a documentation and a guideline of implementation of 
 
 ##2. Deployment Diagrams
 
-[](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.jpg)
+(https://github.com/tamarke/Final_Project_Yeshiva/blob/master/DP.jpg)
 
 ##3. CRC Cards & Class Diagrams
 ##4. Sequence Diagram
