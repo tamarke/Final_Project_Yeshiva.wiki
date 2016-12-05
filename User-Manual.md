@@ -9,6 +9,16 @@ You required to have an explorer browser, chrome browser or firefox browser to b
 By clicking on [this link](https://github.com/tamarke/Final_Project_Yeshiva/wiki) you will be able to get YedidOn.
 
 ##How to use: (right now is able to be change)
-On "Home page" you will be able see YedidOn logo and some words about the project.
-You will be able to see also 
+On the main page you will be able see YedidOn logo and some words about the project.
+You will be able to see also a login button, and a register button.
+###Login:
+To login your profile and messages, you have to insert username and usercode.
+The software will log you in if the username and usercore are known to the system.
+Otherwise, you will get error message.
+###Register:
+To register to the program, you reqired to insert first name, last name, ID number, phone number, mailing address, e-mail address, and resson of interesting (member, secretary or donate).
+Your details will be checked by a secretary or mannager and you will receive a response within two weeks from the date of registration.
+
+###Report a bug:
+If you encounter a bug during use, we would appreciate if we notice a bug report to report@yedidon.co.il or by adding a comment at the bottom of the page message.
 
