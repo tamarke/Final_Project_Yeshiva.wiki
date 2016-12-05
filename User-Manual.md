@@ -8,6 +8,7 @@ This software product should not by installed on your own computer before using.
 You required to have an explorer browser, chrome browser or firefox browser to be able to use the product.
 By clicking on [this link](https://github.com/tamarke/Final_Project_Yeshiva/wiki) you will be able to get YedidOn.
 
-##How to use:
-
+##How to use: (right now is able to be change)
+On "Home page" you will be able see YedidOn logo and some words about the project.
+You will be able to see also 
 
