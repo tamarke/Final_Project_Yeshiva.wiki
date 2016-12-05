@@ -19,6 +19,6 @@ Otherwise, you will get error message.
 To register to the program, you reqired to insert first name, last name, ID number, phone number, mailing address, e-mail address, and resson of interesting (member, secretary or donate).
 Your details will be checked by a secretary or mannager and you will receive a response within two weeks from the date of registration.
 
-###Report a bug:
+##Report a bug:
 If you encounter a bug during use, we would appreciate if we notice a bug report to report@yedidon.co.il or by adding a comment at the bottom of the page message.
 
