@@ -5,4 +5,4 @@
 ##[Developer Manual](https://github.com/tamarke/Final_Project_Yeshiva/wiki/Developer-Manual)
 <br/>
 ###Next Iteration:
-[Iteration 1/MVP](https://github.com/tamarke/Final_Project_Yeshiva/wiki/iteration_1-MPV)
+[Iteration 1/MVP](https://github.com/tamarke/Final_Project_Yeshiva/wiki/iteration_1-MVP)
