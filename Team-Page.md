@@ -6,6 +6,7 @@
 * Leah
 * Hodaya Mz.
 * Adina Z.
+* Chani F.
 
 ###Team differences:
 We don't have so much differences between all of us, but...
