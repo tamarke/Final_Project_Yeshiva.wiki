@@ -12,4 +12,8 @@ In this iteration we will give the client the first touch with the future app. H
 ###Retro prespective - goals and results:
 All goals were achieved.
 
-###[Product Backlog](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
+###[Product Backlog](https://github.com/tamarke/Final_Project_Yeshiva/milestone/2?closed=1)
+
+##From 17/01/2017:
+After checking again the client request, we made switch in the project (and in the iterations).
+Not all the goals have been achieved yet. In the next iterations we will do some of the goals we wanted to do in this one.
