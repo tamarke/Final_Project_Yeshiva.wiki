@@ -5,7 +5,7 @@
 
 ###Software
 * We added legacy checking on inputs of Register Graduate page.
-* We created collection of graduates on our DB and connected to it.
+* We created collection of graduates on our DB and made connection to it.
 
 ###[Product backlog](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4)
 
