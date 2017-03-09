@@ -1,4 +1,13 @@
 #In this iteration:
+##Goals:
+In this iteration our goals are to:
+* Change the design of the product to be moderner.
+* Create an HTTP request from client side to server side.
+* Send data from client to server.
+
+##Roles:
+Scrum master: Ayelet.
+
 ###Design
 * We changed the design of our product to be much more modern.
 * Other words, we started our project again in the unknown time...
