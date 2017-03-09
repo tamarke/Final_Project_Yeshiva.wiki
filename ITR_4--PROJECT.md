@@ -1,8 +1,21 @@
 #In this iteration:
-###We do all issues we didn't do until now...
+##Goals:
+In this iteration our goals are to:
 * Put data in DB.
 * Get data from DB.
-* Presentation that concludes our project in this course.
+* Make a presentation that concludes our project in this course.
 
-###[Product Backlog](https://github.com/tamarke/Final_Project_Yeshiva/milestone/5)
+##Roles:
+* Scrum master: Ayelet.
+* Put data in DB: Hodaya & Adina.
+* Get data from DB: Leah & Chani.
+* Presentation: Tammar.
+
+##Product backlog:
+[Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/5)<br>
+[Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/iter4.jpg)
+
+
+
 ###[Presentation](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnP.pdf)
