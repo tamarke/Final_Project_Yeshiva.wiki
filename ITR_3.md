@@ -9,7 +9,7 @@ In this iteration our goals are to:
 Scrum master: Ayelet.
 
 ##Product backlog:
-[Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4?closed=1)
+[Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4?closed=1)<br>
 [Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
 
 ##Test:
