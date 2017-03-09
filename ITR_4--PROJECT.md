@@ -48,19 +48,21 @@ While this project, we met:
 
 ###Details:
 ####Iteration 1:
-Development of main screens and infrastructure.<br>
+Development of main screens and infrastructures.<br>
 Create Home-Page, Graduates-Page and Contact us -Page.
 
 ####Iteration 2:
-End screens -Graduates screen.
+End screens -Graduates screen.<br>
+Create the server.
 
 ####Iteration 3:
 Final design.<br>
-Create tables in DB and adding logic.
+Create tables in DB.<br>
+Adding logic.
 
 ####Iteration 4 -End:
 Checking donation's process.<br>
-Organize graduates' names and years.<br>
+Organize graduates' names.<br>
 Get and put data in DB.<br>
 
 ##Main lessons we learned:
@@ -77,7 +79,7 @@ Payment: Right now won't be able by credit card.
 ##Summarize:
 Tools that were helpful:
 * GitHub: Helped us to work parallel and to organize the code and its synchronization.
-* WebStorm: This work environment was helpful due to support to all useful languages in the project.
+* WebStorm: This work environment was helpful due to support to all usage languages in the project.
 
 ##Development plans:
 * Expansion the site to let access to details of externals donates.
@@ -85,10 +87,12 @@ Tools that were helpful:
 
 #Course summarize:
 * Get the knowledge and tools to build a whole project.
+* Get us to understand project's process in reality.
+* Get us to understand the importance of taking warranty.
 * Learn new and unknown technologies.
 * Work with tool to organize versions.
 * Experience working with staff.
 
-##Code:
+#Code:
 [Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)<br>
 [Presentation](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnP.pdf)
