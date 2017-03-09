@@ -12,6 +12,7 @@ Scrum master: Ayelet.
 ##Product backlog:
 [Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4?closed=1)<br>
 [Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/iter3.jpg)
 
 ##Test:
 - [x] Send a request to server side and ensure that server received the request.
