@@ -15,7 +15,7 @@ Scrum master: Ayelet.
 ![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/iter3.jpg)
 
 ##Test:
-- [x] Send a request to server side and ensure that server received the request.
+- [x] Send a request from client side to server side and ensure that server received the request -by a message.
 
 ##Code:
 [Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)
