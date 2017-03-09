@@ -48,20 +48,20 @@ While this project, we met:
 
 ###Details:
 ####Iteration 1:
-Development of main screens and infrastructure.
+Development of main screens and infrastructure.<br>
 Create Home-Page, Graduates-Page and Contact us -Page.
 
 ####Iteration 2:
 End screens -Graduates screen.
 
 ####Iteration 3:
-Final design.
+Final design.<br>
 Create tables in DB and adding logic.
 
 ####Iteration 4 -End:
-Checking donation's process.
-Organize graduates' names and years.
-Get and put data in DB.
+Checking donation's process.<br>
+Organize graduates' names and years.<br>
+Get and put data in DB.<br>
 
 ##Main lessons we learned:
 ### * Distribution of time:
@@ -71,7 +71,7 @@ While the iterations, we learned to distribute our time as best as possible to b
 We learned to distribute the work between us in which will convey the best skills of each one of us.
 
 ##Security:
-After discussion with our client, we decided the site will be Local-Host, meaning, the product will be installed in client's own computer, so, we didn't have to execute security.
+After discussion with our client, we decided the site will be Local-Host, meaning, the product will be installed in client's own computer, so, we didn't have to execute security.<br>
 Payment: Right now won't be able by credit card.
 
 ##Summarize:
