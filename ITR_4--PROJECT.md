@@ -16,6 +16,7 @@ In this iteration our goals are to:
 [Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
 ![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/iter4.jpg)
 
-
+##Test:
+- [x] Inserting details of graduates in "Register-Form", and ensure they appear when print graduates details from DB.
 
 ###[Presentation](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnP.pdf)
