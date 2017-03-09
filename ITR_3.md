@@ -4,6 +4,7 @@ In this iteration our goals are to:
 * Change the design of the product to be moderner.
 * Create an HTTP request from client side to server side.
 * Send data from client to server.
+* Create tables on MLab.
 
 ##Roles:
 Scrum master: Ayelet.
