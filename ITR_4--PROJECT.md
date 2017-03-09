@@ -4,6 +4,7 @@ In this iteration our goals are to:
 * Put data in DB.
 * Get data from DB.
 * Make a presentation that concludes our project in this course.
+* Summarize the project.
 
 ##Roles:
 * Scrum master: Ayelet.
@@ -17,12 +18,77 @@ In this iteration our goals are to:
 ![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/iter4.jpg)
 
 ##Test:
-- [x] Inserting details of graduates in "Register-Form", and ensure they appear when print graduates details from DB.
+- [x] Inserting details of graduates in "Register-Form", and ensure they appear when print graduates details from DB. <br>
+
+#Summarize of the project:
+##Remind you...
+YedidOn is a site project to center details about graduates of Yeshivat "Hayey Moshe" under one place.<br>
+We planned this project will do:
+* Adding a donation from graduate.
+* Organize all donations that all graduates donated.
+* Sorted list of all graduates by year of study.<br>
+<br>Eventually, we didn't give the option of sorting the graduates due to non-time.
+
+##Technologies:
+While this project, we met:
+* Client side: Angular, Bootstrap.
+* Server side: MongoDB, NodeJS.<br>
+<br>Code has been organized by GIT.
+
+##Development process:
+1. Idea: by Leah & Hodaya.
+2. Initial project.
+3. SRS.
+4. SDS.
+5. ZFR -Iteration 0.
+6. Iteration 1.
+7. Iteration 2.
+8. Iteration 3.
+9. Iteration 4 -End.
+
+###Details:
+####Iteration 1:
+Development of main screens and infrastructure.
+Create Home-Page, Graduates-Page and Contact us -Page.
+
+####Iteration 2:
+End screens -Graduates screen.
+
+####Iteration 3:
+Final design.
+Create tables in DB and adding logic.
+
+####Iteration 4 -End:
+Checking donation's process.
+Organize graduates' names and years.
+Get and put data in DB.
+
+##Main lessons we learned:
+### * Distribution of time:
+While the iterations, we learned to distribute our time as best as possible to be able to do our best to end the project on time.
+
+### * Distribution of work:
+We learned to distribute the work between us in which will convey the best skills of each one of us.
+
+##Security:
+After discussion with our client, we decided the site will be Local-Host, meaning, the product will be installed in client's own computer, so, we didn't have to execute security.
+Payment: Right now won't be able by credit card.
+
+##Summarize:
+Tools that were helpful:
+* GitHub: Helped us to work parallel and to organize the code and its synchronization.
+* WebStorm: This work environment was helpful due to support to all useful languages in the project.
+
+##Development plans:
+* Expansion the site to let access to details of externals donates.
+* Payment over the site -adding an option to pay by credit card on the site.
+
+#Course summarize:
+* Get the knowledge and tools to build a whole project.
+* Learn new and unknown technologies.
+* Work with tool to organize versions.
+* Experience working with staff.
 
 ##Code:
-[Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)
-
-
-
-
-###[Presentation](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnP.pdf)
+[Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)<br>
+[Presentation](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/YedidOnP.pdf)
