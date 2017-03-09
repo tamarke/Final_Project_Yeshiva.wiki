@@ -9,14 +9,14 @@ In this iteration our goals are to:
 Scrum master: Ayelet.
 
 ##Product backlog:
-###[Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4?closed=1)
-###[Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
+[Issues](https://github.com/tamarke/Final_Project_Yeshiva/milestone/4?closed=1)
+[Schedule management](https://github.com/tamarke/Final_Project_Yeshiva/projects/1)
 
 ##Test:
 - [x] Send a request to server side and ensure that server received the request.
 
 ##Code:
-###[Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)
+[Click here](https://github.com/tamarke/Final_Project_Yeshiva/tree/master/yedidOn)
 
 ##Next iteration:
 [Iteration 4](https://github.com/tamarke/Final_Project_Yeshiva/wiki/ITR_4--PROJECT)
