@@ -84,6 +84,18 @@ Tools that were helpful:
 ##Development plans:
 * Expansion the site to let access to details of externals donates.
 * Payment over the site -adding an option to pay by credit card on the site.
+##View:
+###Home page:
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/homepage.jpg)
+###Register -graduate:
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/registergtaduate.jpg)
+###Register -donate:
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/registerdonate.jpg)
+###List of graduates:
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/graduates.jpg)
+###About:
+![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/about.jpg)
+
 
 #Course summarize:
 * Get the knowledge and tools to build a whole project.
