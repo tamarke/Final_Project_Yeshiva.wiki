@@ -83,7 +83,7 @@ Tools that were helpful:
 
 ##Development plans:
 * Expansion the site to let access to details of externals donates.
-* Payment over the site -adding an option to pay by credit card on the site.
+* Payment over the site -adding an option to pay by credit card on the site.<br>
 ##View:
 ###Home page:
 ![](https://github.com/tamarke/Final_Project_Yeshiva/blob/master/homepage.jpg)
