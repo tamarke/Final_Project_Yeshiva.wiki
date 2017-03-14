@@ -1,6 +1,6 @@
-#Welcome to our team page.
+# Welcome to our team page.
 
-###Team members:
+### Team members:
 * Ayelet
 * Tamar
 * Leah
@@ -8,23 +8,23 @@
 * Adina Z.
 * Chani F.
 
-###Team differences:
+### Team differences:
 We don't have so much differences between all of us, but...
 * Ayelet doesn't live in Jerusalem.
 * Leah is married. She has a certificate of the Institute for Technological engineer, so she has more experience in programming -she made a final project allready.
 * Tamar and Adina work.
 
-###Our client:
+### Our client:
  Friends committee of Yeshivat "Hayey Moshe".
 
-###Other interested parties:
+### Other interested parties:
 * Organizations, institutions and associations.
 * Contributors.
 
-###Code of conduct group members:
+### Code of conduct group members:
 Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, wiki edits, issues, and other contributions that are not aligned to this Code of Conduct. Project maintainers who do not follow the Code of Conduct may be removed from the project team.
 
-###Communication ways between group members:
+### Communication ways between group members:
 * Mobile phone.
 * E-mail.
 * Gitter.
